@@ -1,0 +1,97 @@
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 2rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+/* CRUD container */
+#crud {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+form button {
+  background: #1db954;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1ed760;
+}
+
+/* Lista de playlists */
+#lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #282828;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.card button {
+  margin: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card button:first-child {
+  background: #ffa500;
+  color: white;
+}
+
+.card button:last-child {
+  background: #ff3b3b;
+  color: white;
+}
